@@ -1,45 +1,204 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Md-Riduan | Official Website</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #101827;
-            color: white;
-            text-align: center;
-        }
-        header {
-            padding: 60px 15px;
-            background: #172b46;
-        }
-        h1 {
-            color: #00d9ff;
-        }
-        .content {
-            padding: 40px 15px;
-        }
-        a {
-            color: #00d9ff;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md-Riduan | Premium Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #a88942;
+}
+
+.logo {
+  color: #d4af37;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #d4af37;
+}
+
+.hero {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 15px;
+  background: radial-gradient(circle, #29200e, #080808 70%);
+}
+
+.hero h1 {
+  font-size: clamp(40px, 9vw, 70px);
+  color: #d4af37;
+  margin-bottom: 20px;
+  animation: appear 1.5s ease;
+}
+
+.hero p {
+  font-size: 19px;
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 13px 28px;
+  background: #d4af37;
+  color: #080808;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+h2 {
+  color: #d4af37;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.about p {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.8;
+  color: #ccc;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.art {
+  min-height: 170px;
+  border: 1px solid #a88942;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #30230d, #111);
+  color: #d4af37;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.art:hover {
+  transform: translateY(-7px);
+  background: #382b12;
+}
+
+.contact p {
+  color: #ccc;
+  line-height: 2;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  color: #d4af37;
+  border-top: 1px solid #a88942;
+}
+
+@keyframes appear {
+  from {opacity: 0; transform: translateY(25px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
+  nav a {
+    margin: 0 7px;
+    font-size: 12px;
+  }
+}
+</style>
 </head>
+
 <body>
 
-    <header>
-        <h1>Md-Riduan</h1>
-        <p>Official Art Conversation Website</p>
-    </header>
+<header>
+  <div class="logo">Md-Riduan.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-    <div class="content">
-        <h2>Welcome to My Website</h2>
-        <p>This is my official website.</p>
-        <p>Explore my creative world!</p>
-    </div>
+<div class="hero" id="home">
+  <h1>Md-Riduan</h1>
+  <p>Welcome to My Creative World</p>
+  <a href="#about" class="btn">Explore More</a>
+</div>
+
+<section class="about" id="about">
+  <h2>About Me</h2>
+  <p>
+    Welcome to my official website.
+    This is my creative space.
+    I love creativity, art and design.
+    Explore my website and discover my world.
+  </p>
+</section>
+
+<section id="gallery">
+  <h2>My Art Gallery</h2>
+  <div class="gallery">
+    <div class="art">Creative Art 01</div>
+    <div class="art">Creative Art 02</div>
+    <div class="art">Creative Art 03</div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Me</h2>
+  <p>
+    Thank you for visiting my website.<br>
+    Stay connected with my creative world.
+  </p>
+</section>
+
+<footer>
+  © 2026 Md-Riduan. All Rights Reserved.
+</footer>
 
 </body>
 </html>
