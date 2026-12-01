@@ -290,6 +290,35 @@ img {
   padding: 85px 20px;
   border-bottom: 1px solid rgba(212, 175, 55, 0.35);
                               }
+.about-box {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 28px 24px;
+  background: rgba(20, 20, 20, 0.9);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 14px;
+  line-height: 1.75;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.contact-links a {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-links a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.25);
+}
 
 </style>
 </head>
@@ -318,11 +347,12 @@ img {
 
 <section class="about" id="about">
   <h2>About Me</h2>
-  <p>
+<div class="about-box">
+<p>
     Welcome to my official website.
     This is my creative space.
     I love creativity, art and design.
-    Explore my website and discover my world.</p>
+    Explore my website and discover my world.</p></div>
     <div class="contact-links">
   <a href="https://www.facebook.com/share/1ELpq9jNo8/" target="_blank">Facebook</a>
   <a href="https://youtube.com/@mohdriduan-k6x?si=MM9W33TX5cnsJaWo" target="_blank">YouTube</a>
