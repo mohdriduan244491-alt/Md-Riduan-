@@ -15,7 +15,10 @@
 }
 
 body {
-  background: radial-gradient(circle at top right, #1f1909 0%, #0a0a0a 45%, #050505 100%);
+  background:
+    radial-gradient(circle at 80% 12%, rgba(212, 175, 55, 0.22) 0%, transparent 38%),
+    radial-gradient(circle at 15% 65%, rgba(212, 175, 55, 0.14) 0%, transparent 42%),
+    linear-gradient(180deg, #120f07 0%, #090909 55%, #050505 100%);
   background-attachment: fixed;
   color: white;
   font-family: Arial, sans-serif;
@@ -263,6 +266,19 @@ img {
 .art-sub {
   color: #cccccc;
   font-size: 13px;
+}
+.profile img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #d4af37;
+  box-shadow: 0 0 18px rgba(212, 175, 55, 0.35);
+}
+
+.hero {
+  min-height: auto;
+  padding: 60px 20px;
 }
 
 </style>
