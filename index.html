@@ -15,10 +15,12 @@
 }
 
 body {
-  background: #080808;
+  background: radial-gradient(circle at top right, #1f1909 0%, #0a0a0a 45%, #050505 100%);
+  background-attachment: fixed;
   color: white;
   font-family: Arial, sans-serif;
 }
+
 
 header {
   padding: 22px 8%;
@@ -53,7 +55,6 @@ nav a:hover {
   align-items: center;
   text-align: center;
   padding: 40px 15px;
-  background: radial-gradient(circle, #29200e, #080808 70%);
 }
 
 .hero h1 {
@@ -235,6 +236,34 @@ img {
   color: #111111;
 }
 
+.social-btn {
+  border-radius: 30px !important;
+  letter-spacing: 0.5px;
+}
+
+.order-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #d4af37, #f3d46b);
+  color: #111111;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+  border-radius: 25px;
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.25);
+  transition: 0.3s ease;
+}
+
+.order-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(212, 175, 55, 0.45);
+}
+
+.art-sub {
+  color: #cccccc;
+  font-size: 13px;
+}
 
 </style>
 </head>
@@ -267,15 +296,13 @@ img {
     Welcome to my official website.
     This is my creative space.
     I love creativity, art and design.
-    Explore my website and discover my world.
+    Explore my website and discover my world.</p>
     <div class="contact-links">
-
   <a href="https://www.facebook.com/share/1ELpq9jNo8/" target="_blank">Facebook</a>
   <a href="https://youtube.com/@mohdriduan-k6x?si=MM9W33TX5cnsJaWo" target="_blank">YouTube</a>
   
 </div>
 
-  </p>
 </section>
  
   <h2>My Art Gallery</h2>
@@ -283,13 +310,18 @@ img {
     <div class="art">
     <img src="IMG_20261130_175546.jpg" alt="Arabic Calligraphy Artwork">
     <p>01.Arabic Calligraphy</p>
+<p class="art-sub">Custom Order & Ready Piece</p>
+<a href="https://wa.me/8801801131923?text=Hello%20Md-Riduan,%20I%20want%20to%20order%20Arabic%20Calligraphy." target="_blank" class="order-btn">Order on WhatsApp</a>
+
     </div>
     
     <div class="art">
       <img src="IMG_20261130_175444.jpg" alt="Still Life Painting">
     <p>02.Still Life Painting</p>
+<p class="art-sub">Handcrafted • Custom Size Available</p>
+<a href="https://wa.me/8801801131923?text=Hello%20Md-Riduan,%20I%20want%20to%20order%20Still%20Life%20Painting." target="_blank" class="order-btn">Order on WhatsApp</a>
+
     </div>
-    <div class="art"><p>Creative Art</p></div>
 <section class="contact" id="contact">
   <h2>Contact Me</h2>
 
