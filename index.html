@@ -319,17 +319,83 @@ img {
   transform: translateY(-2px);
   box-shadow: 0 6px 18px rgba(212, 175, 55, 0.25);
 }
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #d4af37;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.brand-logo img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid #d4af37;
+  background: #0a0a0a;
+}
+
+.brand-logo span {
+  font-size: 15px;
+  color: #d4af37;
+}
+
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.cat-btn {
+  background: #141414;
+  color: #d4af37;
+  border: 1px solid #d4af37;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cat-btn.active,
+.cat-btn:hover {
+  background: #d4af37;
+  color: #111111;
+}
+
+.art.hide {
+  display: none;
+}
+
+.art a.btn-download {
+  background: transparent;
+  color: #d4af37;
+  border: 1px solid #d4af37;
+}
+
+.art a.btn-download:hover {
+  background: #d4af37;
+  color: #111111;
+}
 
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">Md-Riduan.</div>
-  <nav>
-<div class="profile">
-    <img src="Screenshot_20261014_153338.jpg" alt="Md Riduan">
+ <div class="logo">
+  <a href="#home" class="brand-logo">
+    <img src="Picsart_26-12-02_15-38-40-011.jpg" alt="MR ART WALLPAPER Logo">
+    <span>MR ART WALLPAPER</span>
+  </a>
 </div>
+
 
 
     <a href="#home">Home</a>
@@ -340,7 +406,7 @@ img {
 </header>
 
 <div class="hero" id="home">
-  <h1>Md-Riduan</h1>
+  <h1>MR ART WALLPAPER</h1>
   <p>Welcome to My Creative World</p>
   <a href="#about" class="btn">Explore More</a>
 </div>
@@ -361,15 +427,45 @@ img {
 
 </section>
  
-  <h2>My Art Gallery</h2>
-  <div class="gallery">
-    <div class="art">
-    <img src="IMG_20261130_175546.jpg" alt="Arabic Calligraphy Artwork">
-    <p>01.Arabic Calligraphy</p>
-<p class="art-sub">Custom Order & Ready Piece</p>
-<a href="https://wa.me/8801801131923?text=Hello%20Md-Riduan,%20I%20want%20to%20order%20Arabic%20Calligraphy." target="_blank" class="order-btn">Order on WhatsApp</a>
+  <h2>Art Wallpapers</h2>
 
-    </div>
+<div class="category-tabs">
+  <button class="cat-btn active" onclick="filterWallpaper('all', this)">All</button>
+  <button class="cat-btn" onclick="filterWallpaper('calligraphy', this)">Calligraphy</button>
+  <button class="cat-btn" onclick="filterWallpaper('art', this)">Art & Painting</button>
+  <button class="cat-btn" onclick="filterWallpaper('live', this)">Live Wallpaper</button>
+  <button class="cat-btn" onclick="filterWallpaper('premium', this)">Premium</button>
+</div>
+
+<div class="gallery">
+  <div class="art" data-category="calligraphy">
+    <img src="IMG_20261130_175546.jpg" alt="Arabic Calligraphy Wallpaper">
+    <p>01. Arabic Calligraphy HD</p>
+    <p class="art-sub">Calligraphy • Free Download</p>
+    <a href="IMG_20261130_175546.jpg" download="MR-Calligraphy-Wallpaper.jpg" class="btn-download">Download Free</a>
+  </div>
+
+  <div class="art" data-category="art">
+    <img src="IMG_20261130_175444.jpg" alt="Still Life Art Wallpaper">
+    <p>02. Still Life Art Wallpaper</p>
+    <p class="art-sub">Art & Painting • Free Download</p>
+    <a href="IMG_20261130_175444.jpg" download="MR-Still-Life-Art-Wallpaper.jpg" class="btn-download">Download Free</a>
+  </div>
+
+  <div class="art" data-category="live">
+    <img src="IMG_20261130_175546.jpg" alt="Golden Flow Live Wallpaper">
+    <p>03. Golden Flow Live</p>
+    <p class="art-sub">Live Wallpaper • Smooth Motion</p>
+    <a href="https://wa.me/8801801131923?text=Hello%20mr%20art%20wallpaper,%20I%20want%20the%20Live%20Wallpaper:%20Golden%20Flow." target="_blank">Get Live File</a>
+  </div>
+
+  <div class="art" data-category="premium">
+    <img src="IMG_20261130_175444.jpg" alt="Premium Custom Wallpaper">
+    <p>04. Custom Premium Art</p>
+    <p class="art-sub">Premium • Custom Design Order</p>
+    <a href="https://wa.me/8801801131923?text=Hello%20mr%20art%20wallpaper,%20I%20want%20to%20order%20a%20Custom%20Premium%20Wallpaper." target="_blank">Order Premium</a>
+  </div>
+</div>
     
     <div class="art">
       <img src="IMG_20261130_175444.jpg" alt="Still Life Painting">
@@ -392,6 +488,22 @@ img {
 <footer>
   © 2026 Md-Riduan. All Rights Reserved.
 </footer>
-  
+<script>
+  function filterWallpaper(category, btn) {
+    const buttons = document.querySelectorAll('.cat-btn');
+    buttons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    const items = document.querySelectorAll('.gallery .art');
+    items.forEach(item => {
+      if (category === 'all' || item.getAttribute('data-category') === category) {
+        item.classList.remove('hide');
+      } else {
+        item.classList.add('hide');
+      }
+    });
+  }
+</script>
+
 </body>
 </html>
