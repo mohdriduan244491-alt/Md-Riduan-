@@ -383,6 +383,80 @@ img {
   background: #d4af37;
   color: #111111;
 }
+.cat-divider {
+  border: 0;
+  border-top: 1px solid #ffffff;
+  opacity: 0.75;
+  margin: 28px 0 20px;
+}
+
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.cat-btn {
+  background: #141414;
+  color: #d4af37;
+  border: 1px solid #d4af37;
+  padding: 9px 16px;
+  border-radius: 22px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.cat-btn.active,
+.cat-btn:hover {
+  background: #d4af37;
+  color: #111111;
+}
+
+.art.hide {
+  display: none;
+}
+
+.art a.btn-download {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  background: #d4af37;
+  color: #111111;
+  border: 1px solid #d4af37;
+  transition: 0.25s ease;
+}
+
+.art a.btn-download:hover {
+  background: transparent;
+  color: #d4af37;
+}
+
+.art a.btn-premium {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  background: transparent;
+  color: #ffd700;
+  border: 1px solid #ffd700;
+  transition: 0.25s ease;
+}
+
+.art a.btn-premium:hover {
+  background: #ffd700;
+  color: #111111;
+}
 
 </style>
 </head>
@@ -426,54 +500,69 @@ img {
 </div>
 
 </section>
- 
-  <h2>Art Wallpapers</h2>
+ <hr class="cat-divider">
+
+<h2>Art Wallpapers</h2>
 
 <div class="category-tabs">
   <button class="cat-btn active" onclick="filterWallpaper('all', this)">All</button>
-  <button class="cat-btn" onclick="filterWallpaper('calligraphy', this)">Calligraphy</button>
-  <button class="cat-btn" onclick="filterWallpaper('art', this)">Art & Painting</button>
+  <button class="cat-btn" onclick="filterWallpaper('art', this)">Art Wallpaper</button>
+  <button class="cat-btn" onclick="filterWallpaper('bw', this)">Black and White Wallpaper</button>
+  <button class="cat-btn" onclick="filterWallpaper('animatic', this)">Animatic Wallpaper</button>
   <button class="cat-btn" onclick="filterWallpaper('live', this)">Live Wallpaper</button>
-  <button class="cat-btn" onclick="filterWallpaper('premium', this)">Premium</button>
+  <button class="cat-btn" onclick="filterWallpaper('premium', this)">Premium Wallpaper</button>
 </div>
 
-<div class="gallery">
-  <div class="art" data-category="calligraphy">
-    <img src="IMG_20261130_175546.jpg" alt="Arabic Calligraphy Wallpaper">
-    <p>01. Arabic Calligraphy HD</p>
-    <p class="art-sub">Calligraphy • Free Download</p>
-    <a href="IMG_20261130_175546.jpg" download="MR-Calligraphy-Wallpaper.jpg" class="btn-download">Download Free</a>
-  </div>
-
+<div class="gallery" id="wallpaperGallery">
+  <!-- Art Wallpaper -->
   <div class="art" data-category="art">
-    <img src="IMG_20261130_175444.jpg" alt="Still Life Art Wallpaper">
-    <p>02. Still Life Art Wallpaper</p>
-    <p class="art-sub">Art & Painting • Free Download</p>
-    <a href="IMG_20261130_175444.jpg" download="MR-Still-Life-Art-Wallpaper.jpg" class="btn-download">Download Free</a>
+    <img src="Picsart_26-12-02_11-40-45-055.jpg" alt="Art Wallpaper 01">
+    <p>01. Art Wallpaper</p>
+    <p class="art-sub">Art Wallpaper • Free (Data Charge Only)</p>
+    <a href="Picsart_26-12-02_11-40-45-055.jpg" download="MR-Art-Wallpaper-01.jpg" class="btn-download">Download Free</a>
   </div>
 
+  <!-- Black and White Wallpaper -->
+  <div class="art" data-category="bw">
+    <img src="Picsart_26-12-02_11-41-10-184.jpg" alt="Black and White Wallpaper 01">
+    <p>02. Black & White Wallpaper</p>
+    <p class="art-sub">Black & White • Free (Data Charge Only)</p>
+    <a href="Picsart_26-12-02_11-41-10-184.jpg" download="MR-BW-Wallpaper-01.jpg" class="btn-download">Download Free</a>
+  </div>
+
+  <!-- Animatic Wallpaper -->
+  <div class="art" data-category="animatic">
+    <img src="Picsart_26-12-02_17-55-56-240.jpg" alt="Animatic Wallpaper 01">
+    <p>03. Animatic Wallpaper</p>
+    <p class="art-sub">Animatic • Free (Data Charge Only)</p>
+    <a href="Picsart_26-12-02_17-55-56-240.jpg" download="MR-Animatic-Wallpaper-01.jpg" class="btn-download">Download Free</a>
+  </div>
+
+  <!-- Live Wallpaper -->
   <div class="art" data-category="live">
-    <img src="IMG_20261130_175546.jpg" alt="Golden Flow Live Wallpaper">
-    <p>03. Golden Flow Live</p>
-    <p class="art-sub">Live Wallpaper • Smooth Motion</p>
-    <a href="https://wa.me/8801801131923?text=Hello%20mr%20art%20wallpaper,%20I%20want%20the%20Live%20Wallpaper:%20Golden%20Flow." target="_blank">Get Live File</a>
+    <img src="Picsart_26-12-02_17-55-31-634.jpg" alt="Live Wallpaper 01">
+    <p>04. Live Wallpaper</p>
+    <p class="art-sub">Live Wallpaper • Free (Data Charge Only)</p>
+    <a href="Picsart_26-12-02_17-55-31-634.jpg" download="MR-Live-Wallpaper-01.jpg" class="btn-download">Download Free</a>
   </div>
 
+  <!-- Extra Free Wallpaper -->
+  <div class="art" data-category="art">
+    <img src="Picsart_26-12-02_17-56-17-827.jpg" alt="Art Wallpaper 02">
+    <p>05. Creative Art Wallpaper</p>
+    <p class="art-sub">Art Wallpaper • Free (Data Charge Only)</p>
+    <a href="Picsart_26-12-02_17-56-17-827.jpg" download="MR-Art-Wallpaper-02.jpg" class="btn-download">Download Free</a>
+  </div>
+
+  <!-- Premium Wallpaper -->
   <div class="art" data-category="premium">
-    <img src="IMG_20261130_175444.jpg" alt="Premium Custom Wallpaper">
-    <p>04. Custom Premium Art</p>
-    <p class="art-sub">Premium • Custom Design Order</p>
-    <a href="https://wa.me/8801801131923?text=Hello%20mr%20art%20wallpaper,%20I%20want%20to%20order%20a%20Custom%20Premium%20Wallpaper." target="_blank">Order Premium</a>
+    <img src="Picsart_26-12-02_18-10-59-911.jpg" alt="Premium Wallpaper 01">
+    <p>06. Exclusive Premium Wallpaper</p>
+    <p class="art-sub">Premium Wallpaper • Special Edition</p>
+    <a href="https://wa.me/8801801131923?text=Hello%20mr%20art%20wallpaper,%20I%20want%20to%20get%20Download%20Premium:%20Exclusive%20Premium%20Wallpaper." target="_blank" class="btn-premium">Download Premium</a>
   </div>
 </div>
-    
-    <div class="art">
-      <img src="IMG_20261130_175444.jpg" alt="Still Life Painting">
-    <p>02.Still Life Painting</p>
-<p class="art-sub">Handcrafted • Custom Size Available</p>
-<a href="https://wa.me/8801801131923?text=Hello%20Md-Riduan,%20I%20want%20to%20order%20Still%20Life%20Painting." target="_blank" class="order-btn">Order on WhatsApp</a>
 
-    </div>
       <div class="about-box">
     <p>
       If you are interested, feel free to contact me via my WhatsApp link or email below.
@@ -489,21 +578,109 @@ img {
   © 2026 Md-Riduan. All Rights Reserved.
 </footer>
 <script>
-  function filterWallpaper(category, btn) {
-    const buttons = document.querySelectorAll('.cat-btn');
-    buttons.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
+   
+<script>
+  const WHATSAPP_NUMBER = "8801801131923";
 
-    const items = document.querySelectorAll('.gallery .art');
-    items.forEach(item => {
-      if (category === 'all' || item.getAttribute('data-category') === category) {
-        item.classList.remove('hide');
+  // প্রতিটি ক্যাটাগরিতে ১ থেকে ১০০ পর্যন্ত slot তৈরি করা হচ্ছে।
+  // নতুন ছবি যোগ করতে চাইলে নির্দিষ্ট category ও নম্বর (1-100)-এর "file" এ ছবির নাম বসান।
+  const WALLPAPER_SLOTS = {
+    art: [
+      { title: "Art Wallpaper 01", file: "Picsart_26-12-02_11-40-45-055.jpg" },
+      { title: "Creative Art Wallpaper 02", file: "Picsart_26-12-02_17-56-17-827.jpg" }
+    ],
+    bw: [
+      { title: "Black & White Wallpaper 01", file: "Picsart_26-12-02_11-41-10-184.jpg" }
+    ],
+    animatic: [
+      { title: "Animatic Wallpaper 01", file: "Picsart_26-12-02_17-55-56-240.jpg" }
+    ],
+    live: [
+      { title: "Live Wallpaper 01", file: "Picsart_26-12-02_17-55-31-634.jpg" }
+    ],
+    premium: [
+      { title: "Exclusive Premium Wallpaper 01", file: "Picsart_26-12-02_18-10-59-911.jpg" }
+    ]
+  };
+
+  function buildSlotsPerCategory(categoryKey, labelText, isPremium) {
+    const configured = WALLPAPER_SLOTS[categoryKey] || [];
+    const slots = [];
+    for (let i = 0; i < 100; i++) {
+      const item = configured[i] || {
+        title: `${labelText} #${String(i + 1).padStart(2, "0")}`,
+        file: "" // ভবিষ্যতে ছবির নাম এখানে বসাবেন, যেমন: "new-art-03.jpg"
+      };
+      slots.push({
+        category: categoryKey,
+        label: labelText,
+        premium: isPremium,
+        title: item.title,
+        file: item.file
+      });
+    }
+    return slots;
+  }
+
+  function renderAllWallpapers() {
+    const gallery = document.getElementById("wallpaperGallery");
+    if (!gallery) return;
+
+    const allSlots = [
+      ...buildSlotsPerCategory("art", "Art Wallpaper", false),
+      ...buildSlotsPerCategory("bw", "Black & White Wallpaper", false),
+      ...buildSlotsPerCategory("animatic", "Animatic Wallpaper", false),
+      ...buildSlotsPerCategory("live", "Live Wallpaper", false),
+      ...buildSlotsPerCategory("premium", "Premium Wallpaper", true)
+    ];
+
+    gallery.innerHTML = "";
+
+    allSlots.forEach((wp) => {
+      if (!wp.file) return; // খালি slot গুলো আপাতত লুকানো থাকবে
+
+      const card = document.createElement("div");
+      card.className = "art";
+      card.setAttribute("data-category", wp.category);
+
+      const safeDownloadName = wp.title.replace(/\s+/g, "-") + ".jpg";
+      const actionHtml = wp.premium
+        ? `<a href="https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello mr art wallpaper, I want Download Premium: " + wp.title)}" target="_blank" class="btn-premium">Download Premium</a>`
+        : `<a href="${wp.file}" download="${safeDownloadName}" class="btn-download">Download Free</a>`;
+
+      const subText = wp.premium
+        ? `${wp.label} • Special Edition`
+        : `${wp.label} • Free (Data Charge Only)`;
+
+      card.innerHTML = `
+        <img src="${wp.file}" alt="${wp.title}">
+        <p>${wp.title}</p>
+        <p class="art-sub">${subText}</p>
+        ${actionHtml}
+      `;
+
+      gallery.appendChild(card);
+    });
+  }
+
+  function filterWallpaper(category, btn) {
+    const buttons = document.querySelectorAll(".cat-btn");
+    buttons.forEach((b) => b.classList.remove("active"));
+    if (btn) btn.classList.add("active");
+
+    const items = document.querySelectorAll("#wallpaperGallery .art");
+    items.forEach((item) => {
+      if (category === "all" || item.getAttribute("data-category") === category) {
+        item.classList.remove("hide");
       } else {
-        item.classList.add('hide');
+        item.classList.add("hide");
       }
     });
   }
+
+  renderAllWallpapers();
 </script>
+
 
 </body>
 </html>
